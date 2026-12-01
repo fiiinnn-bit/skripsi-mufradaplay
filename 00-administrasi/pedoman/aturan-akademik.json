@@ -1,0 +1,116 @@
+﻿{
+    "guideline":  {
+                      "title":  "Panduan Teknis Penulisan Skripsi Prodi Pendidikan Bahasa Arab",
+                      "institution":  "Institut Agama Islam Badrus Sholeh",
+                      "faculty":  "Fakultas Tarbiyah",
+                      "program":  "Pendidikan Bahasa Arab",
+                      "academic_year":  "2023/2024",
+                      "status":  "CONFIRMED"
+                  },
+    "proposal":  {
+                     "sections":  [
+                                      "Latar Belakang",
+                                      "Rumusan Masalah",
+                                      "Tujuan Penelitian",
+                                      "Manfaat Penelitian",
+                                      "Hipotesis (untuk penelitian kuantitatif)",
+                                      "Batasan Penelitian",
+                                      "Penjelasan Judul dan Batasannya",
+                                      "Penelitian Terdahulu",
+                                      "Kerangka Teori",
+                                      "Metodologi Penelitian",
+                                      "Referensi"
+                                  ]
+                 },
+    "thesis":  {
+                   "preliminary":  [
+                                       "Sampul Luar",
+                                       "Halaman Judul",
+                                       "Pernyataan Keaslian",
+                                       "Halaman Persetujuan",
+                                       "Halaman Pengesahan",
+                                       "Halaman Persembahan",
+                                       "Abstrak",
+                                       "Kata Pengantar",
+                                       "Motto",
+                                       "Daftar Isi"
+                                   ],
+                   "chapters":  {
+                                    "I":  {
+                                              "title":  "Pendahuluan",
+                                              "sections":  [
+                                                               "Latar Belakang",
+                                                               "Rumusan Masalah",
+                                                               "Tujuan Penelitian",
+                                                               "Manfaat Penelitian",
+                                                               "Hipotesis (kuantitatif)",
+                                                               "Batasan Penelitian",
+                                                               "Penjelasan Judul dan Batasannya",
+                                                               "Penelitian Terdahulu"
+                                                           ]
+                                          },
+                                    "II":  {
+                                               "title":  "Kerangka Teoritis"
+                                           },
+                                    "III":  {
+                                                "title":  "Metode Penelitian",
+                                                "sections":  [
+                                                                 "Pendekatan dan Jenis Penelitian",
+                                                                 "Rancangan Penelitian",
+                                                                 "Populasi dan Sampel",
+                                                                 "Metode Pengumpulan Data",
+                                                                 "Instrumen Penelitian",
+                                                                 "Analisis Data",
+                                                                 "Validasi Data"
+                                                             ]
+                                            },
+                                    "IV":  {
+                                               "title":  "Analisis dan Pembahasan Penelitian",
+                                               "sections":  [
+                                                                "Deskripsi Data",
+                                                                "Temuan Hasil Penelitian",
+                                                                "Pembahasan Hasil Penelitian"
+                                                            ]
+                                           },
+                                    "V":  {
+                                              "title":  "Penutup",
+                                              "sections":  [
+                                                               "Simpulan",
+                                                               "Saran"
+                                                           ]
+                                          }
+                                },
+                   "back_matter":  [
+                                       "Daftar Pustaka",
+                                       "Lampiran"
+                                   ]
+               },
+    "abstract":  {
+                     "languages":  [
+                                       "Indonesia",
+                                       "Arab",
+                                       "Inggris"
+                                   ],
+                     "maximum_words":  300,
+                     "font":  {
+                                  "indonesian":  "Times New Roman 12pt",
+                                  "arabic":  "Traditional Arabic 18pt",
+                                  "english":  "Times New Roman 12pt"
+                              },
+                     "line_spacing":  1,
+                     "word_limit_interpretation":  "PENDING_CONFIRMATION"
+                 },
+    "formatting":  {
+                       "citation_style":  "PENDING",
+                       "bibliography_style":  "PENDING",
+                       "paper_size":  "PENDING",
+                       "margins":  "PENDING",
+                       "body_font":  "PENDING",
+                       "body_line_spacing":  "PENDING"
+                   },
+    "verification":  {
+                         "current_guideline_validity":  "CONFIRMED",
+                         "institution_name_on_cover":  "PENDING",
+                         "abstract_word_limit":  "PENDING"
+                     }
+}

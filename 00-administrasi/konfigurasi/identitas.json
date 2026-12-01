@@ -1,0 +1,49 @@
+﻿{
+  "project": {
+    "name": "MufradaPlay",
+    "status": "development"
+  },
+  "research": {
+    "title": "Pengembangan Website Permainan Interaktif untuk Pembelajaran Mufradat Bahasa Arab bagi Siswa Kelas X MA Al-Hikmah dengan Model ADDIE",
+    "field": "Pendidikan Bahasa Arab",
+    "product": "MufradaPlay",
+    "target": "Siswa kelas X MA Al-Hikmah",
+    "method": "Research and Development",
+    "development_model": "ADDIE",
+    "working_language": "Indonesia",
+    "final_language": null
+  },
+  "participants": {
+    "students": {
+      "included": true,
+      "count": null
+    },
+    "material_expert": {
+      "included": true,
+      "name": null
+    },
+    "media_expert": {
+      "included": true,
+      "name": null
+    }
+  },
+  "academic": {
+    "institution": "Institut Agama Islam Badrus Sholeh",
+    "program": "Pendidikan Bahasa Arab",
+    "guideline": "Panduan Teknis Penulisan Skripsi Prodi Pendidikan Bahasa Arab Tahun 2023/2024"
+  },
+  "supervisor": {
+    "name": null,
+    "academic_title": null
+  },
+  "confirmation": {
+    "title": "CONFIRMED",
+    "method": "CONFIRMED",
+    "development_model": "CONFIRMED",
+    "final_language": "PENDING",
+    "student_count": "PENDING",
+    "expert_identity": "PENDING",
+    "supervisor_identity": "PENDING",
+    "research_procedure": "PENDING"
+  }
+}
